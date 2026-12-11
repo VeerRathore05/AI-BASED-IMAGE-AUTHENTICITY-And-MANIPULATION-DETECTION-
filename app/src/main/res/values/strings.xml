@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">VeriLens</string>
+    <string name="app_subtitle">AI-Based Image Authenticity &amp; Manipulation Detection</string>
+
+    <!-- Navigation -->
+    <string name="nav_analyze">Analyze</string>
+    <string name="nav_batch">Batch Mode</string>
+    <string name="nav_architecture">Architecture</string>
+
+    <!-- Home / Upload Screen -->
+    <string name="upload_card_title">Upload Image for Authenticity Analysis</string>
+    <string name="upload_supported_formats">Supported formats: JPEG • PNG • WebP</string>
+    <string name="upload_pick_button">Browse Device Photos</string>
+    <string name="upload_replace_button">Change Image</string>
+    <string name="analyze_button">Analyze Image</string>
+    <string name="analyzing_button">Running Multi-Cue Pipeline…</string>
+    <string name="samples_section_title">Forensic Lab Test Samples</string>
+    <string name="samples_section_subtitle">Synthesized test inputs for instant academic demonstration</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Forensic Analysis Report</string>
+    <string name="results_back_desc">Return to upload screen</string>
+    <string name="results_view_side_by_side">Side-by-Side</string>
+    <string name="results_view_overlay">Heatmap Overlay</string>
+    <string name="results_layer_heatmap">Grad-CAM Map</string>
+    <string name="results_layer_ela">ELA Map</string>
+    <string name="results_layer_frequency">DCT Spectrum</string>
+    <string name="results_layer_residual">Noise Residual</string>
+    <string name="results_original_label">Original Image</string>
+    <string name="results_heatmap_label">Manipulation Heatmap</string>
+    <string name="results_opacity_label">Heatmap Opacity</string>
+    <string name="results_confidence_label">Confidence</string>
+    <string name="results_summary_title">Forensic Explanation</string>
+    <string name="results_ai_panel_title">Semantic AI Reasoning Stream</string>
+    <string name="results_ai_firebase_notice">Sample AI output shown. Live Gemini Vision semantic analysis requires enabling Firebase AI Logic.</string>
+    <string name="results_tech_panel_title">Additional Technical Details</string>
+    <string name="results_robustness_title">Post-Processing Robustness Test</string>
+    <string name="results_robustness_subtitle">Verify score stability under real-world social-media degradation (Section 4.5)</string>
+    <string name="results_robustness_jpeg">Simulate JPEG Q=60</string>
+    <string name="results_robustness_noise">Add Gaussian Noise</string>
+    <string name="results_robustness_reset">Restore Original</string>
+
+    <!-- Batch Mode -->
+    <string name="batch_title">Batch Authenticity Screening</string>
+    <string name="batch_subtitle">Analyze multiple images and compare scores in a unified summary table</string>
+    <string name="batch_pick_button">Select Multiple Images</string>
+    <string name="batch_run_samples">Run on 3 Lab Samples</string>
+    <string name="batch_empty_title">No batch results yet</string>
+    <string name="batch_empty_subtitle">Pick multiple photos from your device or run the 3 forensic lab samples to populate the summary table.</string>
+
+    <!-- Architecture & Metrics -->
+    <string name="arch_title">Multi-Cue Forensic Architecture</string>
+    <string name="arch_subtitle">System design, inference pipeline &amp; evaluation targets from the B.Tech. CSE Synopsis</string>
+    <string name="theme_toggle_desc">Toggle light or dark forensic theme</string>
+</resources>

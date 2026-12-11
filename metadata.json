@@ -1,0 +1,6 @@
+{
+  "name": "VeriLens",
+  "description": "AI-based image authenticity and manipulation detection system combining spatial, frequency, residual, and semantic forensic analysis with visual heatmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
